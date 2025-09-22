@@ -1,0 +1,12 @@
+[
+  {
+    "field": "contract_id",
+    "action": "toObjectId",
+    "validateRegex": "^[0-9a-fA-F]{24}$"
+  },
+  {
+    "field": "price_str",
+    "action": "toNumber",
+    "validateRegex": "^\\d+(\\.\\d+)?$"
+  }
+]
